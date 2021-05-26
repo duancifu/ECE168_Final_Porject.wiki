@@ -19,6 +19,6 @@ Zeyu Duan
 * Photon Mapping (in progress):
 
 ## Test Scene:
-![Alt attribute text Here](ECE168_Final_Porject/final_project_test_1280_~TIR.png)
-![](images/final_project_test_1280_~TIR.png?raw=true)
+
+![](final_project_test_1280_~TIR.png?raw=true)
 

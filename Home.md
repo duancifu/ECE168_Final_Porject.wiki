@@ -18,7 +18,10 @@ Zeyu Duan
 
 * Photon Mapping (in progress):
 
+* Bugs fix in GGX (in progress):
+> There is a unknown bug in ggx implementation. This bug causes the noise not decreasing as the SPP increased. 
+
 ## Test Scene:
 
-![](https://github.com/duancifu/ECE168_Final_Porject/blob/main/final_project_test_1280_~TIR.png)
+![SPP=1280](https://github.com/duancifu/ECE168_Final_Porject/blob/main/final_project_test_1280_~TIR.png)
 

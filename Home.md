@@ -20,5 +20,5 @@ Zeyu Duan
 
 ## Test Scene:
 
-![](ECE168_Final_Porject/final_project_test_1280_~TIR.png?raw=true)
+![](https://github.com/duancifu/ECE168_Final_Porject/blob/main/final_project_test_1280_~TIR.png)
 

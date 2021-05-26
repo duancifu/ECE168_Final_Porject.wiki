@@ -20,5 +20,5 @@ Zeyu Duan
 
 ## Test Scene:
 
-![](final_project_test_1280_~TIR.png?raw=true)
+![](ECE168_Final_Porject/final_project_test_1280_~TIR.png?raw=true)
 

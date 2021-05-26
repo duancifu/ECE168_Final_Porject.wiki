@@ -1,0 +1,23 @@
+# **ECE 168 Final project proposal**
+
+***
+Zeyu Duan
+
+***
+## Features:
+* Obj loader (in progress):
+
+> This module will load the model from given .obj file. The loading part is finished and tested. I'm currently focusing on combining this function to our Sceneloader.cpp and cooperating with the .test file.
+ 
+* Physical based refraction & reflection (finished):
+
+> This module handles the refraction of transparent objects. The logic of this module is that it always handle the refraction of transparent objects, but for reflection, it only handles the reflection happens inside the transparent object. For TIR, it will trace a new ray to the TIR direction, and for other inside reflection, it will trace two rays, one at the reflection direction (this ray can be disable to speed up rendering), one at refraction direction. Fresnel reflection is considered for both low to high and high to low. For the outside of transparent objects, direct and indirect lighting are considered as normal and eventually multiplied by the reflection factor computed from Schlick’s approximation.
+
+* Light absorption (finished):
+> This module now can correctly track the distance that a ray traveled in a transparent object. The absorption follows the Beer's Law.
+
+* Photon Mapping (in progress):
+
+## Test Scene:
+
+

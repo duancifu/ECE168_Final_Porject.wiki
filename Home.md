@@ -23,5 +23,7 @@ Zeyu Duan
 
 ## Test Scene:
 
-![SPP=1280](https://github.com/duancifu/ECE168_Final_Porject/blob/main/final_project_test_1280_~TIR.png)
+![](https://github.com/duancifu/ECE168_Final_Porject/blob/main/final_project_test_1280_~TIR.png)
+
+Rendered with spp=1280, transparency and caustics look all good, but the cause of noise is unknown.
 

@@ -51,7 +51,7 @@ This glass material absorbs red and blue lights, the body of dragon appears blac
 
 With the help of scattering and other settings, we can generate different types of liquid.
 
-From left to right is milk, chemical solution and water, rendered with spp=6400 and NEE enabled.
+From left to right is milk, chemical solution and water, rendered with spp=6400.
 ***
 
 

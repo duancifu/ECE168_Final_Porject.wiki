@@ -5,9 +5,12 @@ Zeyu Duan
 
 ***
 ## Features:
-* Obj loader (in progress):
+* Obj loader (finished):
 
-> This module will load the model from given .obj file. The loading part is finished and tested. I'm currently focusing on combining this function to our Sceneloader.cpp and cooperating with the .test file.
+> This module will load the model from given .obj file using the tinyObjLoader library. It's now working correctly and can be called by using loadObj <filepath/filename> in the *.test file. An example is shown below
+
+command loadObj CSE-168-OptiX-Starter-Code-master/Scenes/final/Dragon.obj
+
  
 * Physical based refraction & reflection (finished):
 
@@ -16,7 +19,7 @@ Zeyu Duan
 * Light absorption (finished):
 > This module now can correctly track the distance that a ray traveled in a transparent object. The absorption follows the Beer's Law.
 
-* Photon Mapping (in progress):
+* Homogenous volumetric rendering (finished):
 
 * Bugs fix in GGX (in progress):
 > There is a unknown bug in ggx implementation. This bug causes the noise not decreasing as the SPP increased. 

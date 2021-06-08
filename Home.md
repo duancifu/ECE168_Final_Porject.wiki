@@ -13,7 +13,6 @@ Zeyu Duan A92003220 zeduan@ucsd.edu
 
 > This module will load the model from given .obj file using the tinyObjLoader library. It's now working correctly and can be called by using loadObj <filepath/filename> in the *.test file. An example is shown below
 
-command loadObj CSE-168-OptiX-Starter-Code-master/Scenes/final/Dragon.obj
 
 ![](https://github.com/duancifu/ECE168_Final_Porject/blob/main/Dragon_Diffuse.png)
 

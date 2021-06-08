@@ -42,7 +42,7 @@ A simple test case is below.
 
 Combine all features together, this dragon is rendered with 6400 spp:
 
-This glass material absorbs red and blue lights, the body of dragon appears black because most blue lights from the back wall are absorbed.
+This glass material absorbs red and blue lights, the body of dragon appears black because it absorbs most blue light from the back wall.
 
 ![](https://github.com/duancifu/ECE168_Final_Porject/blob/main/Dragon_6400.png)
 
